@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model weights (bring your own)
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Media & data outputs
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+Model/
+Videos/
+video/
+New Result/
+Distance estimation checkerBox Results/
+
+# OS
+.DS_Store

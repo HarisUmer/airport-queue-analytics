@@ -1,0 +1,260 @@
+{
+  "rows": 2,
+  "cols": 5,
+  "grid_cells": [
+    [
+      {
+        "cell_id": 1,
+        "row": 0,
+        "col": 0,
+        "top_left": [
+          335,
+          349
+        ],
+        "top_right": [
+          511,
+          336
+        ],
+        "bottom_left": [
+          335,
+          349
+        ],
+        "bottom_right": [
+          511,
+          336
+        ],
+        "center": [
+          423,
+          342
+        ]
+      },
+      {
+        "cell_id": 2,
+        "row": 0,
+        "col": 1,
+        "top_left": [
+          511,
+          336
+        ],
+        "top_right": [
+          687,
+          323
+        ],
+        "bottom_left": [
+          511,
+          336
+        ],
+        "bottom_right": [
+          687,
+          323
+        ],
+        "center": [
+          599,
+          329
+        ]
+      },
+      {
+        "cell_id": 3,
+        "row": 0,
+        "col": 2,
+        "top_left": [
+          687,
+          323
+        ],
+        "top_right": [
+          863,
+          310
+        ],
+        "bottom_left": [
+          687,
+          323
+        ],
+        "bottom_right": [
+          863,
+          310
+        ],
+        "center": [
+          775,
+          316
+        ]
+      },
+      {
+        "cell_id": 4,
+        "row": 0,
+        "col": 3,
+        "top_left": [
+          863,
+          310
+        ],
+        "top_right": [
+          1039,
+          297
+        ],
+        "bottom_left": [
+          863,
+          310
+        ],
+        "bottom_right": [
+          1039,
+          297
+        ],
+        "center": [
+          951,
+          303
+        ]
+      },
+      {
+        "cell_id": 5,
+        "row": 0,
+        "col": 4,
+        "top_left": [
+          1039,
+          297
+        ],
+        "top_right": [
+          1216,
+          284
+        ],
+        "bottom_left": [
+          1039,
+          297
+        ],
+        "bottom_right": [
+          1216,
+          284
+        ],
+        "center": [
+          1127,
+          290
+        ]
+      }
+    ],
+    [
+      {
+        "cell_id": 6,
+        "row": 1,
+        "col": 0,
+        "top_left": [
+          335,
+          349
+        ],
+        "top_right": [
+          511,
+          336
+        ],
+        "bottom_left": [
+          335,
+          349
+        ],
+        "bottom_right": [
+          511,
+          336
+        ],
+        "center": [
+          423,
+          342
+        ]
+      },
+      {
+        "cell_id": 7,
+        "row": 1,
+        "col": 1,
+        "top_left": [
+          511,
+          336
+        ],
+        "top_right": [
+          687,
+          323
+        ],
+        "bottom_left": [
+          511,
+          336
+        ],
+        "bottom_right": [
+          687,
+          323
+        ],
+        "center": [
+          599,
+          329
+        ]
+      },
+      {
+        "cell_id": 8,
+        "row": 1,
+        "col": 2,
+        "top_left": [
+          687,
+          323
+        ],
+        "top_right": [
+          863,
+          310
+        ],
+        "bottom_left": [
+          687,
+          323
+        ],
+        "bottom_right": [
+          863,
+          310
+        ],
+        "center": [
+          775,
+          316
+        ]
+      },
+      {
+        "cell_id": 9,
+        "row": 1,
+        "col": 3,
+        "top_left": [
+          863,
+          310
+        ],
+        "top_right": [
+          1039,
+          297
+        ],
+        "bottom_left": [
+          863,
+          310
+        ],
+        "bottom_right": [
+          1039,
+          297
+        ],
+        "center": [
+          951,
+          303
+        ]
+      },
+      {
+        "cell_id": 10,
+        "row": 1,
+        "col": 4,
+        "top_left": [
+          1039,
+          297
+        ],
+        "top_right": [
+          1216,
+          284
+        ],
+        "bottom_left": [
+          1039,
+          297
+        ],
+        "bottom_right": [
+          1216,
+          284
+        ],
+        "center": [
+          1127,
+          290
+        ]
+      }
+    ]
+  ]
+}
